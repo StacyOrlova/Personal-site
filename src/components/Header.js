@@ -14,19 +14,17 @@ export default function Header() {
   return React.createElement(
     'header',
     { className: `header${scrolled ? ' scrolled' : ''}`, id: 'header' },
-    React.createElement(
-      'a',
-      { className: 'header__logo', href: '#hero' },
-      'Stacy',
-      React.createElement('span', null, '.')
-    ),
+    React.createElement('a', { className: 'header__logo', href: '#hero' }, 'Stacy', React.createElement('span', null, '.')),
     React.createElement(
       'nav',
       { className: 'header__nav', 'aria-label': 'Основная навигация' },
-      NAV_LINKS.map((link) =>
-        React.createElement('a', { key: link.href, href: link.href }, link.label)
-      )
+      NAV_LINKS.map((link) => React.createElement('a', { key: link.href, href: link.href }, link.label))
     ),
-    React.createElement('a', { className: 'btn btn--sm', href: '#social' }, 'Подписаться')
+    React.createElement(
+      'div',
+      { className: 'header__actions' },
+      React.createElement('a', { className: 'btn btn--sm btn--ghost', href: '#booking' }, 'Записаться'),
+      React.createElement('a', { className: 'btn btn--sm', href: '#social' }, 'Подписаться')
+    )
   );
 }

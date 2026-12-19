@@ -9,7 +9,7 @@ export default function Facts() {
     React.createElement(
       'p',
       { className: 'section__subtitle', 'data-reveal': '' },
-      'Немного цифр и фактов'
+      'Три направления, которые меня сформировали'
     ),
     React.createElement(
       'div',
@@ -18,11 +18,7 @@ export default function Facts() {
         React.createElement(
           'article',
           { className: 'fact-card', 'data-reveal': '', key: fact.title },
-          React.createElement(
-            'div',
-            { className: 'fact-card__icon', 'aria-hidden': 'true' },
-            fact.icon
-          ),
+          React.createElement('div', { className: 'fact-card__icon', 'aria-hidden': 'true' }, fact.icon),
           React.createElement('h3', { className: 'fact-card__title' }, fact.title),
           React.createElement('p', { className: 'fact-card__text' }, fact.text)
         )

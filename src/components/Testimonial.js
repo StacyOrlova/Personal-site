@@ -5,17 +5,13 @@ export default function Testimonial() {
   return React.createElement(
     'section',
     { className: 'section testimonial', id: 'testimonial' },
-    React.createElement(
-      'p',
-      { className: 'section__label', 'data-reveal': '' },
-      'Что говорят зрители и коллеги'
-    ),
+    React.createElement('p', { className: 'section__label', 'data-reveal': '' }, 'Взгляд со стороны · впечатления'),
     React.createElement(
       'h2',
       { className: 'section__title', 'data-reveal': '' },
-      'Отзывы',
+      'Что говорят',
       React.createElement('br', null),
-      'и впечатления'
+      'о моих выступлениях'
     ),
     React.createElement(
       'div',
@@ -27,15 +23,7 @@ export default function Testimonial() {
           React.createElement(
             'div',
             { className: 'quote__header' },
-            React.createElement(
-              'div',
-              { className: 'quote__avatar-wrapper' },
-              React.createElement('img', {
-                src: review.avatar,
-                alt: review.name,
-                loading: 'lazy',
-              })
-            ),
+            React.createElement('div', { className: 'quote__avatar-wrapper' }, React.createElement('img', { src: review.avatar, alt: review.name, loading: 'lazy' })),
             React.createElement(
               'div',
               null,

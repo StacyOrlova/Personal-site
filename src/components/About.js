@@ -21,13 +21,28 @@ export default function About() {
         React.createElement(
           'p',
           { className: 'about__text' },
-          'Меня зовут Анастасия — для своих просто Stacy ☁️. Я родилась 17 февраля 2006 года в Таганроге и всю жизнь связана с танцем: десять лет бальных турниров и 42 медали, а сегодня — k-pop: каверы, дуэты и команды. Учусь в ЮФУ (ИКТИБ) и танцую в ансамбле «Высота».'
+          'Я Настя, но на сцене и для своих — Stacy✨. Моя история началась на бальном паркете: раз-два-три — и музыка уже ведёт тебя по залу. А в K-pop всё может поменяться за один припев: секунду назад ты почти замираешь, а на следующем бите нужно выложиться на полную.'
         ),
         React.createElement(
-          'div',
+          'p',
+          { className: 'about__text' },
+          'Больше всего я люблю тот момент, когда перестаёшь думать «куда теперь руку?» и просто наслаждаешься и погружаешься в танец. Вот ради этого на репетиции и звучит: «Давайте ещё раз с начала».'
+        ),
+        React.createElement(
+          'dl',
           { className: 'about__chips' },
-          ABOUT_CHIPS.map((chip) =>
-            React.createElement('span', { className: 'chip', key: chip }, chip)
+          ABOUT_CHIPS.map(({ icon, label, value }) =>
+            React.createElement(
+              'div',
+              { className: 'about__chip', key: label },
+              React.createElement(
+                'dt',
+                { className: 'about__chip-label' },
+                React.createElement('span', { className: 'about__chip-icon', 'aria-hidden': 'true' }, icon),
+                label
+              ),
+              React.createElement('dd', { className: 'about__chip-value' }, value)
+            )
           )
         )
       )

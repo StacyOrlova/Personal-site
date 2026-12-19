@@ -9,8 +9,8 @@ import Gallery from './components/Gallery';
 import Teams from './components/Teams';
 import Facts from './components/Facts';
 import About from './components/About';
-import Ballroom from './components/Ballroom';
-import Festivals from './components/Festivals';
+import Awards from './components/Awards';
+import Booking from './components/Booking';
 import Testimonial from './components/Testimonial';
 import Faq from './components/Faq';
 import Social from './components/Social';
@@ -78,11 +78,7 @@ export default function App() {
   return React.createElement(
     'div',
     { ref: rootRef },
-    React.createElement(
-      'a',
-      { className: 'skip-link', href: '#main' },
-      'Перейти к содержимому'
-    ),
+    React.createElement('a', { className: 'skip-link', href: '#main' }, 'Перейти к содержимому'),
     React.createElement(Header, null),
     React.createElement(
       'main',
@@ -93,8 +89,8 @@ export default function App() {
       React.createElement(Teams, null),
       React.createElement(Facts, null),
       React.createElement(About, null),
-      React.createElement(Ballroom, null),
-      React.createElement(Festivals, null),
+      React.createElement(Awards, null),
+      React.createElement(Booking, null),
       React.createElement(Testimonial, null),
       React.createElement(Faq, null),
       React.createElement(Social, null)

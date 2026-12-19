@@ -23,13 +23,7 @@ export default function Social() {
       SOCIAL_LINKS.map((link) =>
         React.createElement(
           'a',
-          {
-            className: 'social-link',
-            href: link.url,
-            target: '_blank',
-            rel: 'noopener noreferrer',
-            key: link.url,
-          },
+          { className: 'social-link', href: link.url, target: '_blank', rel: 'noopener noreferrer', key: link.url },
           React.createElement('span', { className: 'social-link__name' }, link.name),
           React.createElement('span', { className: 'social-link__handle' }, link.handle),
           React.createElement('span', { className: 'social-link__arrow', 'aria-hidden': 'true' }, '→')

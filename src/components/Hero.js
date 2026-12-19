@@ -15,25 +15,16 @@ export default function Hero() {
           'p',
           { className: 'badge', 'data-hero': '' },
           React.createElement('span', { className: 'badge__dot', 'aria-hidden': 'true' }),
-          '42 медали · 10 лет на сцене'
+          '42 медали · 14 лет на сцене'
         ),
         React.createElement(
           'h1',
           { className: 'hero__title' },
+          React.createElement('span', { className: 'hero__line' }, React.createElement('span', { className: 'hero__line-text' }, 'Жизнь')),
           React.createElement(
             'span',
             { className: 'hero__line' },
-            React.createElement('span', { className: 'hero__line-text' }, 'Жизнь')
-          ),
-          React.createElement(
-            'span',
-            { className: 'hero__line' },
-            React.createElement(
-              'span',
-              { className: 'hero__line-text' },
-              'в ',
-              React.createElement('em', { className: 'hero__accent' }, 'движении')
-            )
+            React.createElement('span', { className: 'hero__line-text' }, React.createElement('em', { className: 'hero__accent' }, 'в движении'))
           )
         ),
         React.createElement(
@@ -44,12 +35,7 @@ export default function Hero() {
         React.createElement(
           'div',
           { className: 'hero__actions', 'data-hero': '' },
-          React.createElement(
-            'a',
-            { className: 'btn', href: '#social' },
-            'Смотреть выступления ',
-            React.createElement('span', { className: 'btn__arrow', 'aria-hidden': 'true' }, '→')
-          ),
+          React.createElement('a', { className: 'btn', href: '#social' }, 'Смотреть выступления ', React.createElement('span', { className: 'btn__arrow', 'aria-hidden': 'true' }, '→')),
           React.createElement('a', { className: 'btn btn--ghost', href: '#ballroom' }, '🏆 Награды')
         )
       ),
@@ -63,9 +49,9 @@ export default function Hero() {
           alt: 'Stacy — портрет',
           draggable: 'false',
         }),
-        React.createElement('span', { className: 'hero__chip hero__chip--1' }, '🏆 42 медали'),
-        React.createElement('span', { className: 'hero__chip hero__chip--2' }, '🔥 K-pop · 5 команд'),
-        React.createElement('span', { className: 'hero__chip hero__chip--3' }, '🎓 ЮФУ · «Высота»')
+        React.createElement('span', { className: 'hero__chip hero__chip--1' }, '🎧 Трек на репите'),
+        React.createElement('span', { className: 'hero__chip hero__chip--2' }, '✨ Время танцевать'),
+        React.createElement('span', { className: 'hero__chip hero__chip--3' }, '💜 На сцене')
       )
     ),
     React.createElement(
@@ -75,11 +61,7 @@ export default function Hero() {
         React.createElement(
           'div',
           { className: 'stat', key: stat.label },
-          React.createElement(
-            'span',
-            { className: 'stat__num' },
-            React.createElement('span', { 'data-count': stat.count }, stat.count)
-          ),
+          React.createElement('span', { className: 'stat__num' }, React.createElement('span', { 'data-count': stat.count }, stat.count)),
           React.createElement('span', { className: 'stat__label' }, stat.label)
         )
       )
