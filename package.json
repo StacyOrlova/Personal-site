@@ -2,6 +2,7 @@
   "name": "stacy-cra",
   "version": "1.0.0",
   "private": true,
+  "homepage": "https://stacyorlova.github.io/Personal-site",
   "dependencies": {
     "gsap": "^3.12.5",
     "react": "^18.3.1",
